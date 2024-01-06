@@ -6,7 +6,7 @@ Spring Bukkit Framework is a powerful and flexible library designed to seamlessl
 
 Feel free to contribute and ask questions on our Discord server.
 
-### Modules
+## Modules
 
 - core
 - command
