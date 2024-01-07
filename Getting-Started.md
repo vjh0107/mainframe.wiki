@@ -22,7 +22,7 @@ Is there any need to build a fatjar? The short and clear answer is `No`.
 <summary><U>explanation that no one wants to know</U></summary>
 
 Spigot provides the SpigotLibraryLoader for each independent plugin to load the library from a different class loader, which can help resolve version conflicts between libraries.
-This became the key to making the SpringFramework available on the Spigot plugin. The Spring ComponentScan fits very well in this environment.
+This became the key to making the SpringFramework available on . The Spring ComponentScan fits very well in this environment.
 &nbsp;
 
 Fatjars produce various errors in the complex environment of the Spring.
@@ -54,7 +54,7 @@ It automatically adds the necessary for one plugin to be created.
 - Spring TX
 </details>
 
-Additional modules can be added as needed. The module is automatically set up when you add it (by Spring's component scan).
+Additional modules can be added when needed. The module is automatically set up when you add it (by Spring's component scan).
 
 - `jpa module` By simply adding this module, you can use the JPA feature of SpringFramework.
 - `coroutines module` Add KotlinX Coroutines supports. 
