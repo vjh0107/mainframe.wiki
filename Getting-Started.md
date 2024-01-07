@@ -22,9 +22,10 @@ Is there any need to build a fatjar? The short and clear answer is `No`.
 <summary><U>explanation that no one wants to know</U></summary>
 
 Spigot provides the SpigotLibraryLoader for each independent plugin to load the library from a different class loader, which can help resolve version conflicts between libraries.
+This became the key to making the SpringFramework available on the Spigot plugin. The Spring ComponentScan fits very well in this environment.
 &nbsp;
 
-This became the key to making the SpringFramework available on the Spigot plugin. The Spring ComponentScan fits very well in this environment, and shadows produce various errors in the complex environment of the Spring.
+Fatjars produce various errors in the complex environment of the Spring.
 </details>
 
 Just simply use the Gradle's default task, Jar.
