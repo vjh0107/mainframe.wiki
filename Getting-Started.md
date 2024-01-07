@@ -28,7 +28,7 @@ This became the key to making the SpringFramework available on the Spigot plugin
 Fatjars produce various errors in the complex environment of the Spring.
 </details>
 
-Just simply use the Gradle's default task, Jar.
+Just simply use the Gradle's default task, Jar. Then specify the dependency notations in your plugin.yml.
 
 ```yaml
 name: ExamplePlugin
